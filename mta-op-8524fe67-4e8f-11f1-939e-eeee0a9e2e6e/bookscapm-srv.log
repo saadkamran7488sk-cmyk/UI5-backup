@@ -1,0 +1,1124 @@
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:27:34.216126] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 7be8cb54-0581-4dfc-5c47-061f (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:27:34.216172] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 7be8cb54-0581-4dfc-5c47-061f (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:27:34.234825] Process has crashed with type: "web" (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:27:34.250504] App instance exited with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc payload: {"instance"=>"7be8cb54-0581-4dfc-5c47-061f", "index"=>0, "cell_id"=>"77283d80-dfa7-40ba-ba4e-265aef112085", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>7, "crash_timestamp"=>1778650054211976311, "version"=>"ad2c162a-b8b4-4161-b0c0-a02f70bfbddc"} (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:27:34.420448] Exit status 137 (STDOUT, PROXY)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:27:37.884764] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 7be8cb54-0581-4dfc-5c47-061f (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:37.523389] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 0076a821-48f1-4855-7079-e417 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:38.293263] Security group rules were updated (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:38.384948] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 0076a821-48f1-4855-7079-e417 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:39.035189] Downloading droplet... (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:40.941424] Downloaded droplet (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:40.941543] Starting health monitoring of container (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:41.081501] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:41.319258] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:41.893475] > bookscapm@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:41.893506] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.171140] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:35:42.169Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.171553] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.341812] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:35:42.341Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343670] node:internal/modules/cjs/loader:1421 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343694] const err = new Error(message); (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343700] ^ (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343704] Error: Cannot find '@sap/xssec'. Make sure to install it with 'npm i @sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343708] Cannot find module '@sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343715] Require stack: (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343718] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343724] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343727] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343729] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343733] - /home/vcap/app/node_modules/@sap/cds/lib/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343735] - /home/vcap/app/node_modules/@sap/cds/bin/serve.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343737] at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343740] at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343743] at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343749] at Module._load (node:internal/modules/cjs/loader:1227:37) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343751] at TracingChannel.traceSync (node:diagnostics_channel:328:14) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343753] at wrapModuleLoad (node:internal/modules/cjs/loader:245:24) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343756] at Module.require (node:internal/modules/cjs/loader:1504:12) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343758] at require (node:internal/modules/helpers:152:16) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343763] at Object.<anonymous> (/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js:2:17) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343766] at Module._compile (node:internal/modules/cjs/loader:1761:14) { (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343768] code: 'MODULE_NOT_FOUND', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343772] requireStack: [ (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343776] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343779] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343782] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343784] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343786] '/home/vcap/app/node_modules/@sap/cds/lib/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343789] '/home/vcap/app/node_modules/@sap/cds/bin/serve.js' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343791] ] (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343795] } (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.343800] Node.js v24.13.0 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.359381] npm notice (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.359411] npm notice New minor version of npm available! 11.6.2 -> 11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.359416] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.359419] npm notice To update run: npm install -g npm@11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.359422] npm notice (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:42.434582] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:49.140244] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 0076a821-48f1-4855-7079-e417 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:49.140288] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 0076a821-48f1-4855-7079-e417 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:49.156686] Process has crashed with type: "web" (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:49.169487] App instance exited with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc payload: {"instance"=>"0076a821-48f1-4855-7079-e417", "index"=>0, "cell_id"=>"77283d80-dfa7-40ba-ba4e-265aef112085", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>8, "crash_timestamp"=>1778650549136151763, "version"=>"ad2c162a-b8b4-4161-b0c0-a02f70bfbddc"} (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:49.331710] Exit status 137 (STDOUT, PROXY)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:35:51.501046] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 0076a821-48f1-4855-7079-e417 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:46:49.832011] Updated app with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:46:49.919118] Updating process: "web" (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:08.089079] Stopping app with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:08.391862] Starting app with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:08.593673] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 creating container for instance 5084260d-7250-41bc-5af9-dfb6 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:09.643340] Security group rules were updated (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:09.734239] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully created container for instance 5084260d-7250-41bc-5af9-dfb6 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:10.696348] Downloading droplet... (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:14.974192] Downloaded droplet (58.6M) (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:14.974593] Starting health monitoring of container (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:15.144258] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:15.367490] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:15.881932] > bookscapm@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:15.881964] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.176864] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:47:16.175Z","layer":"cds","component_type":"application","container_id":"10.32.1.5","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.177329] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.363332] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:47:16.362Z","layer":"cds","component_type":"application","container_id":"10.32.1.5","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365396] node:internal/modules/cjs/loader:1421 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365415] const err = new Error(message); (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365420] ^ (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365426] Error: Cannot find '@sap/xssec'. Make sure to install it with 'npm i @sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365432] Cannot find module '@sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365434] Require stack: (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365437] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365440] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365443] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365446] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365449] - /home/vcap/app/node_modules/@sap/cds/lib/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365456] - /home/vcap/app/node_modules/@sap/cds/bin/serve.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365462] at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365464] at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365467] at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365470] at Module._load (node:internal/modules/cjs/loader:1227:37) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365473] at TracingChannel.traceSync (node:diagnostics_channel:328:14) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365476] at wrapModuleLoad (node:internal/modules/cjs/loader:245:24) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365478] at Module.require (node:internal/modules/cjs/loader:1504:12) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365480] at require (node:internal/modules/helpers:152:16) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365487] at Object.<anonymous> (/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js:2:17) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365490] at Module._compile (node:internal/modules/cjs/loader:1761:14) { (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365492] code: 'MODULE_NOT_FOUND', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365496] requireStack: [ (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365500] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365503] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365505] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365511] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365514] '/home/vcap/app/node_modules/@sap/cds/lib/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365517] '/home/vcap/app/node_modules/@sap/cds/bin/serve.js' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365520] ] (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365523] } (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.365560] Node.js v24.13.0 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.381662] npm notice (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.381692] npm notice New minor version of npm available! 11.6.2 -> 11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.381696] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.381703] npm notice To update run: npm install -g npm@11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.381706] npm notice (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:16.462282] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:23.874738] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 stopping instance 5084260d-7250-41bc-5af9-dfb6 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:23.874771] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 destroying container for instance 5084260d-7250-41bc-5af9-dfb6 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:23.878421] Process has crashed with type: "web" (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:23.890170] App instance exited with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc payload: {"instance"=>"5084260d-7250-41bc-5af9-dfb6", "index"=>0, "cell_id"=>"d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>1, "crash_timestamp"=>1778651243857323141, "version"=>"c89d0b1f-32e7-48be-a749-772c502ec5b3"} (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:23.988196] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance cd9b1bcb-3566-4b29-5f6e-2cf5 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:24.236636] Exit status 137 (STDOUT, PROXY)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:24.768366] Security group rules were updated (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:24.866141] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance cd9b1bcb-3566-4b29-5f6e-2cf5 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:25.388653] Downloading droplet... (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:26.336006] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully destroyed container for instance 5084260d-7250-41bc-5af9-dfb6 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:29.512744] Downloaded droplet (58.6M) (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:29.513151] Starting health monitoring of container (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:29.627979] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:29.861152] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.362583] > bookscapm@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.362617] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.668551] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:47:30.667Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.669079] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.840650] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:47:30.839Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842892] node:internal/modules/cjs/loader:1421 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842927] const err = new Error(message); (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842935] ^ (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842942] Error: Cannot find '@sap/xssec'. Make sure to install it with 'npm i @sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842946] Cannot find module '@sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842949] Require stack: (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842955] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842958] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842961] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842964] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842970] - /home/vcap/app/node_modules/@sap/cds/lib/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842972] - /home/vcap/app/node_modules/@sap/cds/bin/serve.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842975] at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842978] at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842981] at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842983] at Module._load (node:internal/modules/cjs/loader:1227:37) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842986] at TracingChannel.traceSync (node:diagnostics_channel:328:14) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842989] at wrapModuleLoad (node:internal/modules/cjs/loader:245:24) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842993] at Module.require (node:internal/modules/cjs/loader:1504:12) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.842996] at require (node:internal/modules/helpers:152:16) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.843] at Object.<anonymous> (/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js:2:17) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.843005] at Module._compile (node:internal/modules/cjs/loader:1761:14) { (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.843009] code: 'MODULE_NOT_FOUND', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.843012] requireStack: [ (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.843015] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.843018] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.843021] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.843024] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.843027] '/home/vcap/app/node_modules/@sap/cds/lib/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.843029] '/home/vcap/app/node_modules/@sap/cds/bin/serve.js' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.843031] ] (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.843035] } (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.843090] Node.js v24.13.0 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.869143] npm notice (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.869176] npm notice New minor version of npm available! 11.6.2 -> 11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.869181] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.869183] npm notice To update run: npm install -g npm@11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.869190] npm notice (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:30.958576] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:37.569221] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance cd9b1bcb-3566-4b29-5f6e-2cf5 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:37.569269] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance cd9b1bcb-3566-4b29-5f6e-2cf5 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:37.582070] Process has crashed with type: "web" (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:37.597109] App instance exited with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc payload: {"instance"=>"cd9b1bcb-3566-4b29-5f6e-2cf5", "index"=>0, "cell_id"=>"77283d80-dfa7-40ba-ba4e-265aef112085", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>2, "crash_timestamp"=>1778651257549363751, "version"=>"c89d0b1f-32e7-48be-a749-772c502ec5b3"} (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:37.688759] Cell c839c7b1-088e-41af-b9b7-66256aacd457 creating container for instance d183c579-f028-4b7a-4b76-2391 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:37.771674] Exit status 137 (STDOUT, PROXY)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:38.502568] Security group rules were updated (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:38.600279] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully created container for instance d183c579-f028-4b7a-4b76-2391 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:39.052516] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 failed to destroy container for instance cd9b1bcb-3566-4b29-5f6e-2cf5 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:39.186329] Downloading droplet... (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:43.055142] Downloaded droplet (58.6M) (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:43.055575] Starting health monitoring of container (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:43.182107] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:43.476050] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:43.974769] > bookscapm@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:43.974796] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.292781] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:47:44.291Z","layer":"cds","component_type":"application","container_id":"10.32.2.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.293135] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.524128] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:47:44.523Z","layer":"cds","component_type":"application","container_id":"10.32.2.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527852] node:internal/modules/cjs/loader:1421 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527869] const err = new Error(message); (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527873] ^ (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527877] Error: Cannot find '@sap/xssec'. Make sure to install it with 'npm i @sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527880] Cannot find module '@sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527885] Require stack: (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527888] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527890] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527896] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527902] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527905] - /home/vcap/app/node_modules/@sap/cds/lib/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527908] - /home/vcap/app/node_modules/@sap/cds/bin/serve.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527911] at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527913] at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527916] at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527921] at Module._load (node:internal/modules/cjs/loader:1227:37) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527924] at TracingChannel.traceSync (node:diagnostics_channel:328:14) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527928] at wrapModuleLoad (node:internal/modules/cjs/loader:245:24) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527931] at Module.require (node:internal/modules/cjs/loader:1504:12) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527933] at require (node:internal/modules/helpers:152:16) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527937] at Object.<anonymous> (/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js:2:17) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527939] at Module._compile (node:internal/modules/cjs/loader:1761:14) { (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527941] code: 'MODULE_NOT_FOUND', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527945] requireStack: [ (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527947] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527950] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527952] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527959] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527962] '/home/vcap/app/node_modules/@sap/cds/lib/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527964] '/home/vcap/app/node_modules/@sap/cds/bin/serve.js' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527966] ] (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527969] } (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.527971] Node.js v24.13.0 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.547474] npm notice (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.547501] npm notice New minor version of npm available! 11.6.2 -> 11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.547505] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.547509] npm notice To update run: npm install -g npm@11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.547511] npm notice (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:44.632144] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:52.191207] Cell c839c7b1-088e-41af-b9b7-66256aacd457 stopping instance d183c579-f028-4b7a-4b76-2391 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:52.191262] Cell c839c7b1-088e-41af-b9b7-66256aacd457 destroying container for instance d183c579-f028-4b7a-4b76-2391 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:52.208847] Process has crashed with type: "web" (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:52.220812] App instance exited with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc payload: {"instance"=>"d183c579-f028-4b7a-4b76-2391", "index"=>0, "cell_id"=>"c839c7b1-088e-41af-b9b7-66256aacd457", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>3, "crash_timestamp"=>1778651272186926119, "version"=>"c89d0b1f-32e7-48be-a749-772c502ec5b3"} (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:53.132801] Exit status 137 (STDOUT, PROXY)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:47:54.885359] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully destroyed container for instance d183c579-f028-4b7a-4b76-2391 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:00.371111] Stopping app with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:00.542910] Starting app with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:00.753067] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance e01e42df-f383-41b4-6291-2224 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:01.671621] Security group rules were updated (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:01.781165] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance e01e42df-f383-41b4-6291-2224 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:02.465726] Downloading droplet... (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:06.685567] Downloaded droplet (58.6M) (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:06.685766] Starting health monitoring of container (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:06.808357] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:07.045389] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:07.583095] > bookscapm@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:07.583131] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:07.860601] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:48:07.859Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:07.861177] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.037558] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:48:08.036Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039553] node:internal/modules/cjs/loader:1421 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039578] const err = new Error(message); (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039585] ^ (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039590] Error: Cannot find '@sap/xssec'. Make sure to install it with 'npm i @sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039594] Cannot find module '@sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039597] Require stack: (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039604] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039607] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039609] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039612] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039617] - /home/vcap/app/node_modules/@sap/cds/lib/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039620] - /home/vcap/app/node_modules/@sap/cds/bin/serve.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039623] at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039625] at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039628] at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039631] at Module._load (node:internal/modules/cjs/loader:1227:37) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039633] at TracingChannel.traceSync (node:diagnostics_channel:328:14) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039636] at wrapModuleLoad (node:internal/modules/cjs/loader:245:24) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039639] at Module.require (node:internal/modules/cjs/loader:1504:12) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039641] at require (node:internal/modules/helpers:152:16) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039645] at Object.<anonymous> (/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js:2:17) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039647] at Module._compile (node:internal/modules/cjs/loader:1761:14) { (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039649] code: 'MODULE_NOT_FOUND', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039654] requireStack: [ (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039656] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039663] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039665] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039671] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039675] '/home/vcap/app/node_modules/@sap/cds/lib/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039677] '/home/vcap/app/node_modules/@sap/cds/bin/serve.js' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039680] ] (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039684] } (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.039688] Node.js v24.13.0 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.055551] npm notice (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.055585] npm notice New minor version of npm available! 11.6.2 -> 11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.055589] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.055592] npm notice To update run: npm install -g npm@11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.055594] npm notice (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:08.169891] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:15.540602] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance e01e42df-f383-41b4-6291-2224 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:15.540648] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance e01e42df-f383-41b4-6291-2224 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:15.541549] Process has crashed with type: "web" (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:15.554769] App instance exited with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc payload: {"instance"=>"e01e42df-f383-41b4-6291-2224", "index"=>0, "cell_id"=>"684caff8-89cd-492b-be01-b3d0835f1763", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>1, "crash_timestamp"=>1778651295518913511, "version"=>"f05576b2-3979-4a4a-b08f-4ebbae0e60b9"} (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:15.721387] Exit status 137 (STDOUT, PROXY)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:15.779828] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 7b03b70b-8236-461f-77eb-9288 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:16.611782] Security group rules were updated (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:16.705284] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 7b03b70b-8236-461f-77eb-9288 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:17.140092] Downloading droplet... (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:18.096284] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance e01e42df-f383-41b4-6291-2224 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:21.013280] Downloaded droplet (58.6M) (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:21.013686] Starting health monitoring of container (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:21.141600] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:21.412411] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:21.949124] > bookscapm@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:21.949151] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.235958] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:48:22.234Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.236477] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.399441] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:48:22.398Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401436] node:internal/modules/cjs/loader:1421 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401456] const err = new Error(message); (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401461] ^ (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401465] Error: Cannot find '@sap/xssec'. Make sure to install it with 'npm i @sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401468] Cannot find module '@sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401475] Require stack: (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401477] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401480] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401482] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401484] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401487] - /home/vcap/app/node_modules/@sap/cds/lib/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401489] - /home/vcap/app/node_modules/@sap/cds/bin/serve.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401492] at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401494] at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401499] at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401501] at Module._load (node:internal/modules/cjs/loader:1227:37) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401504] at TracingChannel.traceSync (node:diagnostics_channel:328:14) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401507] at wrapModuleLoad (node:internal/modules/cjs/loader:245:24) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401509] at Module.require (node:internal/modules/cjs/loader:1504:12) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401511] at require (node:internal/modules/helpers:152:16) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401518] at Object.<anonymous> (/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js:2:17) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401523] at Module._compile (node:internal/modules/cjs/loader:1761:14) { (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401526] code: 'MODULE_NOT_FOUND', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401529] requireStack: [ (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401532] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401534] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401537] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401539] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401543] '/home/vcap/app/node_modules/@sap/cds/lib/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401545] '/home/vcap/app/node_modules/@sap/cds/bin/serve.js' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401548] ] (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401550] } (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.401552] Node.js v24.13.0 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.417159] npm notice (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.417191] npm notice New minor version of npm available! 11.6.2 -> 11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.417196] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.417199] npm notice To update run: npm install -g npm@11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.417206] npm notice (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:22.496869] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:29.678804] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 7b03b70b-8236-461f-77eb-9288 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:29.678850] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 7b03b70b-8236-461f-77eb-9288 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:29.689411] Process has crashed with type: "web" (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:29.705268] App instance exited with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc payload: {"instance"=>"7b03b70b-8236-461f-77eb-9288", "index"=>0, "cell_id"=>"77283d80-dfa7-40ba-ba4e-265aef112085", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>2, "crash_timestamp"=>1778651309659955894, "version"=>"f05576b2-3979-4a4a-b08f-4ebbae0e60b9"} (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:29.789438] Cell c839c7b1-088e-41af-b9b7-66256aacd457 creating container for instance 365e9abe-8575-44df-63cd-d7a6 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:29.794713] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance cd9b1bcb-3566-4b29-5f6e-2cf5 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:29.994673] Exit status 137 (STDOUT, PROXY)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:30.704121] Security group rules were updated (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:30.804260] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully created container for instance 365e9abe-8575-44df-63cd-d7a6 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:31.561283] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance cd9b1bcb-3566-4b29-5f6e-2cf5 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:31.590626] Downloading droplet... (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:33.005997] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 7b03b70b-8236-461f-77eb-9288 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:35.831905] Downloaded droplet (58.6M) (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:35.832224] Starting health monitoring of container (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:35.971811] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:36.213323] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:36.731688] > bookscapm@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:36.731720] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.036538] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:48:37.034Z","layer":"cds","component_type":"application","container_id":"10.32.2.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.037208] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.264369] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:48:37.263Z","layer":"cds","component_type":"application","container_id":"10.32.2.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.267939] node:internal/modules/cjs/loader:1421 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.267957] const err = new Error(message); (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.267964] ^ (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.267970] Error: Cannot find '@sap/xssec'. Make sure to install it with 'npm i @sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.267991] Cannot find module '@sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.267994] Require stack: (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.267997] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268001] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268007] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268012] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268016] - /home/vcap/app/node_modules/@sap/cds/lib/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268018] - /home/vcap/app/node_modules/@sap/cds/bin/serve.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268020] at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268023] at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268027] at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268029] at Module._load (node:internal/modules/cjs/loader:1227:37) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268031] at TracingChannel.traceSync (node:diagnostics_channel:328:14) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268036] at wrapModuleLoad (node:internal/modules/cjs/loader:245:24) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268038] at Module.require (node:internal/modules/cjs/loader:1504:12) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268040] at require (node:internal/modules/helpers:152:16) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268044] at Object.<anonymous> (/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js:2:17) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268046] at Module._compile (node:internal/modules/cjs/loader:1761:14) { (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268048] code: 'MODULE_NOT_FOUND', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268052] requireStack: [ (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268057] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268060] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268063] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268065] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268068] '/home/vcap/app/node_modules/@sap/cds/lib/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268069] '/home/vcap/app/node_modules/@sap/cds/bin/serve.js' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268072] ] (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268074] } (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.268076] Node.js v24.13.0 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.284623] npm notice (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.284652] npm notice New minor version of npm available! 11.6.2 -> 11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.284658] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.284661] npm notice To update run: npm install -g npm@11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.284663] npm notice (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:37.364201] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:43.501981] Cell c839c7b1-088e-41af-b9b7-66256aacd457 stopping instance 365e9abe-8575-44df-63cd-d7a6 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:43.502030] Cell c839c7b1-088e-41af-b9b7-66256aacd457 destroying container for instance 365e9abe-8575-44df-63cd-d7a6 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:43.520689] Process has crashed with type: "web" (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:43.533811] App instance exited with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc payload: {"instance"=>"365e9abe-8575-44df-63cd-d7a6", "index"=>0, "cell_id"=>"c839c7b1-088e-41af-b9b7-66256aacd457", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>3, "crash_timestamp"=>1778651323497399307, "version"=>"f05576b2-3979-4a4a-b08f-4ebbae0e60b9"} (STDOUT, API)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:43.928614] Exit status 137 (STDOUT, PROXY)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:48:46.578371] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully destroyed container for instance 365e9abe-8575-44df-63cd-d7a6 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:35.701587] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 8d4352e9-cb71-4b5a-726f-76e2 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:36.463969] Security group rules were updated (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:36.572460] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 8d4352e9-cb71-4b5a-726f-76e2 (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:37.703950] Downloading droplet... (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:39.354526] Downloaded droplet (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:39.354925] Starting health monitoring of container (STDOUT, CELL)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:39.494648] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:39.716552] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.189446] > bookscapm@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.189482] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.464123] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:49:40.462Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.464632] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.646455] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:49:40.645Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648648] node:internal/modules/cjs/loader:1421 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648680] const err = new Error(message); (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648685] ^ (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648691] Error: Cannot find '@sap/xssec'. Make sure to install it with 'npm i @sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648695] Cannot find module '@sap/xssec' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648697] Require stack: (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648705] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648708] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648710] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648713] - /home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648715] - /home/vcap/app/node_modules/@sap/cds/lib/index.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648718] - /home/vcap/app/node_modules/@sap/cds/bin/serve.js (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648721] at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648723] at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648729] at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648731] at Module._load (node:internal/modules/cjs/loader:1227:37) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648734] at TracingChannel.traceSync (node:diagnostics_channel:328:14) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648736] at wrapModuleLoad (node:internal/modules/cjs/loader:245:24) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648742] at Module.require (node:internal/modules/cjs/loader:1504:12) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648745] at require (node:internal/modules/helpers:152:16) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648752] at Object.<anonymous> (/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js:2:17) (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648754] at Module._compile (node:internal/modules/cjs/loader:1761:14) { (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648756] code: 'MODULE_NOT_FOUND', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648759] requireStack: [ (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648761] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/xssec.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648765] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/jwt-auth.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648767] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/auth/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648770] '/home/vcap/app/node_modules/@sap/cds/lib/srv/middlewares/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648775] '/home/vcap/app/node_modules/@sap/cds/lib/index.js', (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648778] '/home/vcap/app/node_modules/@sap/cds/bin/serve.js' (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.954#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648780] ] (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648782] } (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.648785] Node.js v24.13.0 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.663394] npm notice (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.663431] npm notice New minor version of npm available! 11.6.2 -> 11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.663438] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.663441] npm notice To update run: npm install -g npm@11.14.1 (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.663444] npm notice (STDERR, APP/PROC/WEB)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:40.741747] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:46.479887] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 8d4352e9-cb71-4b5a-726f-76e2 (STDOUT, CELL)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:46.479928] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 8d4352e9-cb71-4b5a-726f-76e2 (STDOUT, CELL)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:46.499514] Process has crashed with type: "web" (STDOUT, API)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:46.511696] App instance exited with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc payload: {"instance"=>"8d4352e9-cb71-4b5a-726f-76e2", "index"=>0, "cell_id"=>"684caff8-89cd-492b-be01-b3d0835f1763", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>4, "crash_timestamp"=>1778651386476364692, "version"=>"f05576b2-3979-4a4a-b08f-4ebbae0e60b9"} (STDOUT, API)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:46.693685] Exit status 137 (STDOUT, PROXY)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:50.184631] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 8d4352e9-cb71-4b5a-726f-76e2 (STDOUT, CELL)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:50.783113] Updated app with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:49:50.889227] Updating process: "web" (STDOUT, API)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:19.019035] Uploading app package for app with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc (STDOUT, API)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:19.236493] Updated app with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:29.309643] Stopping app with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc (STDOUT, API)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:29.498551] Creating build for app with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc (STDOUT, API)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:29.904931] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:29.956748] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:29.956861] Cell c839c7b1-088e-41af-b9b7-66256aacd457 creating container for instance 21be9ed5-273a-436f-b5aa-1fa311e00250 (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:30.791406] Security group rules were updated (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:31.111131] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully created container for instance 21be9ed5-273a-436f-b5aa-1fa311e00250 (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:32.271077] Downloading app package... (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:32.271746] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:32.386011] Downloaded build artifacts cache (224B) (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:32.898670] Downloaded app package (3.4M) (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:33.012693] -----> Nodejs Buildpack version 1.8.44 (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:33.218151] -----> Bootstrapping python (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:33.218179] -----> Installing python 3.11.14 (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:33.218824] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/b5e0345ae0ae1932e7d56fffaa49a487/python_3.11.14_linux_x64_cflinuxfs4_66f53248.tgz] (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:37.635669] -----> Installing binaries (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:37.636046] engines.node (package.json): >=20 (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:37.636084] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:37.636307] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:37.636590] -----> Installing node 24.13.0 (STDOUT, STG)#
+#2026 05 13 05:50:38.955#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51627#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:37.637149] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/2f5692219fecc3eee6e6d507a6bfe7b9/node_24.13.0_linux_x64_cflinuxfs4_a816dee1.tgz] (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:40.430458] Using default npm version: 11.6.2 (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:40.430487] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:40.430922] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/e3a39aedd1236924d69cc2d0637a8ed2/yarn_1.22.22_linux_noarch_any-stack_4911d0a6.tgz] (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:40.844679] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:40.844710] -----> Creating runtime environment (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:40.847521] NODE_ENV=production (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:40.847550] NODE_HOME=/tmp/contents1256994638/deps/0/node (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:40.847553] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:40.847560] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:40.847583] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:40.847640] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:40.847755] -----> Building dependencies (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:40.847764] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:40.847842] Rebuilding any native modules (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:41.680657] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:41.682644] npm notice (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:41.682665] npm notice New minor version of npm available! 11.6.2 -> 11.14.1 (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:41.682670] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.14.1 (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:41.682672] npm notice To update run: npm install -g npm@11.14.1 (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:41.682674] npm notice (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:41.758979] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:42.538809] up to date in 685ms (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:42.539104] 25 packages are looking for funding (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:42.539198] run `npm fund` for details (STDOUT, STG)#
+#2026 05 13 05:50:49.004#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51629#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:43.806464] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 05 13 05:50:59.124#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-34938#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:53.683894] Exit status 0 (STDOUT, STG)#
+#2026 05 13 05:50:59.124#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-34938#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:53.683947] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 05 13 05:50:59.124#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-34938#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:53.684014] Uploading droplet... (STDOUT, STG)#
+#2026 05 13 05:50:59.124#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-34938#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:53.684057] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 05 13 05:50:59.124#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-34938#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:53.703403] Uploaded build artifacts cache (227B) (STDOUT, STG)#
+#2026 05 13 05:50:59.124#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-34938#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:54.441648] Creating droplet for app with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc (STDOUT, API)#
+#2026 05 13 05:51:09.171#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51645#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:59.506268] Uploaded droplet (59.1M) (STDOUT, STG)#
+#2026 05 13 05:51:09.171#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51645#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:50:59.531820] Uploading complete (STDOUT, STG)#
+#2026 05 13 05:51:09.171#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51645#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:00.071343] Cell c839c7b1-088e-41af-b9b7-66256aacd457 stopping instance 21be9ed5-273a-436f-b5aa-1fa311e00250 (STDOUT, STG)#
+#2026 05 13 05:51:09.171#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51645#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:00.071409] Cell c839c7b1-088e-41af-b9b7-66256aacd457 destroying container for instance 21be9ed5-273a-436f-b5aa-1fa311e00250 (STDOUT, STG)#
+#2026 05 13 05:51:09.171#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51645#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:00.129958] Staging complete for build 21be9ed5-273a-436f-b5aa-1fa311e00250 (STDOUT, API)#
+#2026 05 13 05:51:09.171#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51645#
+[PollStageAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:03.371807] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully destroyed container for instance 21be9ed5-273a-436f-b5aa-1fa311e00250 (STDOUT, STG)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:09.258399] Updated app with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc ({:droplet_guid=>"9b98f83c-f04c-482f-bfdc-dc756791f345"}) (STDOUT, API)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:09.461832] Creating revision for app with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc (STDOUT, API)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:09.504180] Starting app with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc (STDOUT, API)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:09.674382] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 5fcabdc4-a7a7-4e06-5c71-510c (STDOUT, CELL)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:10.483080] Security group rules were updated (STDOUT, CELL)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:10.693070] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 5fcabdc4-a7a7-4e06-5c71-510c (STDOUT, CELL)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:11.288979] Downloading droplet... (STDOUT, CELL)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:15.947515] Downloaded droplet (59.1M) (STDOUT, CELL)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:15.947653] Starting health monitoring of container (STDOUT, CELL)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:16.093432] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:16.327861] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:16.843291] > bookscapm@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:16.843326] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:17.145029] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:51:17.143Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:17.145498] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:17.428954] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:51:17.427Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"connect to db > hana {\n  database_id: 'f1af3cc8-80c5-47ee-9d22-ba007ed3ec1a',\n  host: 'f1af3cc8-80c5-47ee-9d22-ba007ed3ec1a.hna1.prod-us10.hanacloud.ondemand.com',\n  port: '443',\n  driver: 'com.sap.db.jdbc.Driver',\n  url: 'jdbc:sap://f1af3cc8-80c5-47ee-9d22-ba007ed3ec1a.hna1.prod-us10.hanacloud.ondemand.com:443?encrypt=true&validateCertificate=true&currentschema=AAA229386BBC4DD98203152997122832',\n  schema: 'AAA229386BBC4DD98203152997122832',\n  certificate: '...',\n  hdi_user: 'AAA229386BBC4DD98203152997122832_449TPBD6QK182HDQSC2G3WQD1_DT',\n  hdi_password: '...',\n  user: 'AAA229386BBC4DD98203152997122832_449TPBD6QK182HDQSC2G3WQD1_RT',\n  password: '...'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:17.467615] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:51:17.466Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"using auth strategy { kind: 'jwt' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:17.542694] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:51:17.542Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"serving LibrarySrv {\n  at: [ '/odata/v4/library-srv' ],\n  decl: 'srv/csn.json:42',\n  impl: 'srv/catalogsrv.js'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:17.555222] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:51:17.554Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"server listening on { url: 'http://localhost:8080' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:17.556565] {"level":"info","logger":"cds","timestamp":"2026-05-13T05:51:17.556Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"654109e1-bf1e-4e94-bca8-a52b507d51bc","component_name":"bookscapm-srv","component_instance":0,"source_instance":0,"organization_name":"f5288420trial","organization_id":"0e3e8584-6eab-4d23-a863-45fbb151ab5b","space_name":"dev","space_id":"c7e82b81-b8a2-422a-9712-da2f49a3fc65","msg":"server v9.9.1 launched in 701 ms","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:18.672786] Container became healthy (STDOUT, CELL)#
+#2026 05 13 05:51:19.215#Z#DEBUG#8524fe67-4e8f-11f1-939e-eeee0a9e2e6e.bookscapm-srv#flowable-async-job-executor-thread-51659#
+[PollStartAppStatusExecution] 654109e1-bf1e-4e94-bca8-a52b507d51bc [2026-05-13T05:51:18.696536] Process became ready with guid 654109e1-bf1e-4e94-bca8-a52b507d51bc payload: {"instance"=>"5fcabdc4-a7a7-4e06-5c71-510c", "index"=>0, "cell_id"=>"684caff8-89cd-492b-be01-b3d0835f1763", "ready"=>true, "version"=>"586d16f1-9858-45f4-9d49-51ca4fbc20a0"} (STDOUT, API)#
