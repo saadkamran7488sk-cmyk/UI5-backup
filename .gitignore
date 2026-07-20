@@ -17,3 +17,19 @@ mta_archives/
 
 # @cap-js/cds-typer
 @cds-models
+# BAS generated files
+.env*
+*.log
+mta-op-*/
+dist/
+*.zip
+
+# Temporary files
+CRASHED*
+0,
+node
+start
+
+*-*-*-*-*-*,
+*.,
+11.15.0

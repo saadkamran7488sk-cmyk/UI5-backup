@@ -17,14 +17,13 @@
     },
     "dataSources": {
       "mainService": {
-        "uri": "/odata/v4/library-srv/",
+         "uri": "/odata/v4/library-srv/",
         "type": "OData",
         "settings": {
           "annotations": [],
           "odataVersion": "4.0"
         }
-      }
-    },
+      }    },
     "crossNavigation": {
       "inbounds": {
         "semobj_bookscapm-display": {

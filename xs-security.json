@@ -7,11 +7,7 @@
       "name": "uaa.user",
       "description": "UAA"
     },
-   {
-    "name": "uaa.user",
-      "description": "UAA"
-   },
-
+  
    {
 
     "name": "$XSAPPNAME.Admin",
@@ -60,20 +56,20 @@
   "role-collections": [
     {
       "name": "AdminCollection",
-      "description": "Admin Collection",
-      "roles": [
-        "Admin"
+      "description": "Role collection for Admin",
+      "role-template-references": [
+        "$XSAPPNAME.Admin"
       ]
     },
     {
       "name": "KidsCollection",
-      "description": "Kids Collection",
-      "roles": [
-        "Kids"
+      "description": "Role collection for Kids",
+      "role-template-references": [
+        "$XSAPPNAME.Kids"
       ]
     }
   ],
   "attributes": [
-    {"name": "booksAgeGroup","description": "booksAgeGroup","value-Type": "s","valueRequired" :false}
+    {"name": "booksAgeGroup","description": "booksAgeGroup","valueType": "string","valueRequired" :false}
   ] 
 }
